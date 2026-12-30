@@ -1,0 +1,1 @@
+{"cranes":[{"name":"Crane A","capacity":"25 Ton"},{"name":"Crane B","capacity":"50 Ton"}],"bookings":[{"customer":"Demo Customer","site":"Demo Site, Delhi","amount":10000,"status":"completed"}],"note":"Fictional demo data only"}
